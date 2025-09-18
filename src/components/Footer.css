@@ -1,0 +1,17 @@
+
+.footer-container {
+  border: 1px solid #FADADD; 
+  background-color: white;
+  padding: 1rem 2rem; 
+  border-radius: 10px; 
+  text-align: right; 
+  margin: 2rem; 
+}
+
+
+.footer-text {
+  margin: 0; 
+  color: #4A4A4A; 
+  font-size: 0.95rem; 
+  font-family: Arial, sans-serif;
+}
